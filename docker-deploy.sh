@@ -16,6 +16,10 @@ PROJECT_NAME="echomind"
 COMPOSE_FILE="docker-compose.yml"
 ENV_FILE=".env"
 
+legacy_compose() {
+    docker-compose -f "$COMPOSE_FILE" "$@"
+}
+
 # 函数：打印信息
 print_info() {
     echo -e "${GREEN}[INFO]${NC} $1"
@@ -84,7 +88,7 @@ check_env_file() {
 build_images() {
     print_info "构建 Docker 镜像..."
 
-    docker-compose build --no-cache
+    legacy_compose build --no-cache
 
     print_info "镜像构建完成"
 }
@@ -93,7 +97,7 @@ build_images() {
 start_services() {
     print_info "启动服务..."
 
-    docker-compose up -d
+    legacy_compose up -d
 
     print_info "服务启动完成"
 }
@@ -102,7 +106,7 @@ start_services() {
 stop_services() {
     print_info "停止服务..."
 
-    docker-compose down
+    legacy_compose down
 
     print_info "服务已停止"
 }
@@ -111,7 +115,7 @@ stop_services() {
 restart_services() {
     print_info "重启服务..."
 
-    docker-compose restart
+    legacy_compose restart
 
     print_info "服务已重启"
 }
@@ -120,7 +124,7 @@ restart_services() {
 status_services() {
     print_info "服务状态:"
 
-    docker-compose ps
+    legacy_compose ps
 }
 
 # 函数：查看日志
@@ -129,10 +133,10 @@ view_logs() {
 
     if [ -z "$service" ]; then
         print_info "查看所有服务日志..."
-        docker-compose logs -f
+        legacy_compose logs -f
     else
         print_info "查看 $service 服务日志..."
-        docker-compose logs -f "$service"
+        legacy_compose logs -f "$service"
     fi
 }
 
@@ -151,7 +155,7 @@ health_check() {
     fi
 
     # 检查 Redis
-    if docker-compose exec -T redis redis-cli ping | grep -q PONG; then
+    if legacy_compose exec -T redis redis-cli ping | grep -q PONG; then
         print_info "✓ Redis 健康"
     else
         print_error "✗ Redis 不健康"
@@ -180,7 +184,7 @@ cleanup() {
     echo
 
     if [[ $REPLY =~ ^[Yy]$ ]]; then
-        docker-compose down -v
+        legacy_compose down -v
         print_info "清理完成"
     else
         print_info "清理已取消"
@@ -196,7 +200,7 @@ backup_data() {
     mkdir -p "$backup_dir"
 
     # 备份 Redis 数据
-    docker-compose exec -T redis redis-cli SAVE
+    legacy_compose exec -T redis redis-cli SAVE
     docker cp echomind-redis:/data/dump.rdb "$backup_dir/"
 
     # 备份 ChromaDB 数据
@@ -229,7 +233,7 @@ restore_data() {
 
     if [[ $REPLY =~ ^[Yy]$ ]]; then
         # 停止服务
-        docker-compose stop
+        legacy_compose stop
 
         # 恢复 Redis 数据
         docker cp "$backup_dir/dump.rdb" echomind-redis:/data/
@@ -243,7 +247,7 @@ restore_data() {
         cp -r "$backup_dir/config" config
 
         # 启动服务
-        docker-compose start
+        legacy_compose start
 
         print_info "恢复完成"
     else

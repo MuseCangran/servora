@@ -2,6 +2,7 @@
 .gitignore
 .idea
 .venv
+venv
 __pycache__
 *.py[cod]
 *.pyo
@@ -25,6 +26,7 @@ config/grafana/
 config/nginx/ssl/
 
 .runtime/
+.dev/
 .worktrees/
 model-calls/
 study/
