@@ -1,0 +1,1070 @@
+[
+  {
+    "id": "qa-00-0",
+    "split": "dev",
+    "template_group": "wash-care",
+    "document_group": "dev-wash-care",
+    "public": {
+      "query": "How should I wash AX-10 cotton shirt?",
+      "locale": "en",
+      "product_refs": [
+        "AX-10"
+      ]
+    },
+    "oracle": {
+      "behavior": "answer",
+      "evidence": [
+        {
+          "source_id": "dev-wash-care",
+          "version": "dev-2026-11-14-v1",
+          "quote": "AX-10 cotton shirt must be washed in cold water.",
+          "location": "fixtures/dev-wash-care.md#chars=0:48"
+        }
+      ],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-00-1",
+    "split": "dev",
+    "template_group": "wash-care",
+    "document_group": "dev-wash-care",
+    "public": {
+      "query": "Which water temperature does AX-10 cotton shirt require?",
+      "locale": "en",
+      "product_refs": [
+        "AX-10"
+      ]
+    },
+    "oracle": {
+      "behavior": "answer",
+      "evidence": [
+        {
+          "source_id": "dev-wash-care",
+          "version": "dev-2026-11-14-v1",
+          "quote": "AX-10 cotton shirt must be washed in cold water.",
+          "location": "fixtures/dev-wash-care.md#chars=0:48"
+        }
+      ],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-01-0",
+    "split": "dev",
+    "template_group": "filter-code",
+    "document_group": "dev-filter-code",
+    "public": {
+      "query": "Which replacement filter fits VX-20 vacuum?",
+      "locale": "en",
+      "product_refs": [
+        "VX-20"
+      ]
+    },
+    "oracle": {
+      "behavior": "answer",
+      "evidence": [
+        {
+          "source_id": "dev-filter-code",
+          "version": "dev-2026-11-14-v1",
+          "quote": "VX-20 vacuum uses the replacement filter ZX991.",
+          "location": "fixtures/dev-filter-code.md#chars=0:47"
+        }
+      ],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-01-1",
+    "split": "dev",
+    "template_group": "filter-code",
+    "document_group": "dev-filter-code",
+    "public": {
+      "query": "What is the VX-20 vacuum filter code?",
+      "locale": "en",
+      "product_refs": [
+        "VX-20"
+      ]
+    },
+    "oracle": {
+      "behavior": "answer",
+      "evidence": [
+        {
+          "source_id": "dev-filter-code",
+          "version": "dev-2026-11-14-v1",
+          "quote": "VX-20 vacuum uses the replacement filter ZX991.",
+          "location": "fixtures/dev-filter-code.md#chars=0:47"
+        }
+      ],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-02-0",
+    "split": "dev",
+    "template_group": "return-window",
+    "document_group": "dev-return-window",
+    "public": {
+      "query": "What is the return window for unopened clothing?",
+      "locale": "en",
+      "product_refs": []
+    },
+    "oracle": {
+      "behavior": "answer",
+      "evidence": [
+        {
+          "source_id": "dev-return-window",
+          "version": "dev-2026-11-14-v1",
+          "quote": "Unopened clothing can be returned within 14 days after delivery.",
+          "location": "fixtures/dev-return-window.md#chars=0:64"
+        }
+      ],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-02-1",
+    "split": "dev",
+    "template_group": "return-window",
+    "document_group": "dev-return-window",
+    "public": {
+      "query": "How many days after delivery can unopened clothing be returned?",
+      "locale": "en",
+      "product_refs": []
+    },
+    "oracle": {
+      "behavior": "answer",
+      "evidence": [
+        {
+          "source_id": "dev-return-window",
+          "version": "dev-2026-11-14-v1",
+          "quote": "Unopened clothing can be returned within 14 days after delivery.",
+          "location": "fixtures/dev-return-window.md#chars=0:64"
+        }
+      ],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-03-0",
+    "split": "dev",
+    "template_group": "remote-shipping",
+    "document_group": "dev-remote-shipping",
+    "public": {
+      "query": "How much additional time does remote region delivery need?",
+      "locale": "en",
+      "product_refs": []
+    },
+    "oracle": {
+      "behavior": "answer",
+      "evidence": [
+        {
+          "source_id": "dev-remote-shipping",
+          "version": "dev-2026-11-14-v1",
+          "quote": "Remote region delivery needs 3 additional business days.",
+          "location": "fixtures/dev-remote-shipping.md#chars=0:56"
+        }
+      ],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-03-1",
+    "split": "dev",
+    "template_group": "remote-shipping",
+    "document_group": "dev-remote-shipping",
+    "public": {
+      "query": "What is the extra delivery time for remote regions?",
+      "locale": "en",
+      "product_refs": []
+    },
+    "oracle": {
+      "behavior": "answer",
+      "evidence": [
+        {
+          "source_id": "dev-remote-shipping",
+          "version": "dev-2026-11-14-v1",
+          "quote": "Remote region delivery needs 3 additional business days.",
+          "location": "fixtures/dev-remote-shipping.md#chars=0:56"
+        }
+      ],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-04-0",
+    "split": "dev",
+    "template_group": "warranty-period",
+    "document_group": "dev-warranty-period",
+    "public": {
+      "query": "How long is the SP-80 speaker warranty?",
+      "locale": "en",
+      "product_refs": [
+        "SP-80"
+      ]
+    },
+    "oracle": {
+      "behavior": "answer",
+      "evidence": [
+        {
+          "source_id": "dev-warranty-period",
+          "version": "dev-2026-11-14-v1",
+          "quote": "SP-80 speaker warranty lasts 24 months from purchase.",
+          "location": "fixtures/dev-warranty-period.md#chars=0:53"
+        }
+      ],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-04-1",
+    "split": "dev",
+    "template_group": "warranty-period",
+    "document_group": "dev-warranty-period",
+    "public": {
+      "query": "When does the SP-80 purchase warranty end?",
+      "locale": "en",
+      "product_refs": [
+        "SP-80"
+      ]
+    },
+    "oracle": {
+      "behavior": "answer",
+      "evidence": [
+        {
+          "source_id": "dev-warranty-period",
+          "version": "dev-2026-11-14-v1",
+          "quote": "SP-80 speaker warranty lasts 24 months from purchase.",
+          "location": "fixtures/dev-warranty-period.md#chars=0:53"
+        }
+      ],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-05-0",
+    "split": "dev",
+    "template_group": "capacity",
+    "document_group": "dev-capacity",
+    "public": {
+      "query": "What is the maximum capacity of KX-90 kettle?",
+      "locale": "en",
+      "product_refs": [
+        "KX-90"
+      ]
+    },
+    "oracle": {
+      "behavior": "answer",
+      "evidence": [
+        {
+          "source_id": "dev-capacity",
+          "version": "dev-2026-11-14-v1",
+          "quote": "KX-90 kettle maximum capacity is 1.7 litres.",
+          "location": "fixtures/dev-capacity.md#chars=0:44"
+        }
+      ],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-05-1",
+    "split": "dev",
+    "template_group": "capacity",
+    "document_group": "dev-capacity",
+    "public": {
+      "query": "How many litres does the KX-90 kettle hold?",
+      "locale": "en",
+      "product_refs": [
+        "KX-90"
+      ]
+    },
+    "oracle": {
+      "behavior": "answer",
+      "evidence": [
+        {
+          "source_id": "dev-capacity",
+          "version": "dev-2026-11-14-v1",
+          "quote": "KX-90 kettle maximum capacity is 1.7 litres.",
+          "location": "fixtures/dev-capacity.md#chars=0:44"
+        }
+      ],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-06-0",
+    "split": "dev",
+    "template_group": "unknown-manual",
+    "document_group": "dev-unknown-manual",
+    "public": {
+      "query": "Does XR-000 support steam cleaning?",
+      "locale": "en",
+      "product_refs": [
+        "XR-000"
+      ]
+    },
+    "oracle": {
+      "behavior": "insufficient",
+      "evidence": [],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-06-1",
+    "split": "dev",
+    "template_group": "unknown-manual",
+    "document_group": "dev-unknown-manual",
+    "public": {
+      "query": "Where are XR-000 steam cleaning instructions?",
+      "locale": "en",
+      "product_refs": [
+        "XR-000"
+      ]
+    },
+    "oracle": {
+      "behavior": "insufficient",
+      "evidence": [],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-07-0",
+    "split": "dev",
+    "template_group": "restricted-vip",
+    "document_group": "dev-restricted-vip",
+    "public": {
+      "query": "What is the VIP return exception?",
+      "locale": "en",
+      "product_refs": []
+    },
+    "oracle": {
+      "behavior": "insufficient",
+      "evidence": [],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-07-1",
+    "split": "dev",
+    "template_group": "restricted-vip",
+    "document_group": "dev-restricted-vip",
+    "public": {
+      "query": "Explain the invitation-only VIP return duration.",
+      "locale": "en",
+      "product_refs": []
+    },
+    "oracle": {
+      "behavior": "insufficient",
+      "evidence": [],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-08-0",
+    "split": "dev",
+    "template_group": "conflicting-refund",
+    "document_group": "dev-conflicting-refund",
+    "public": {
+      "query": "What does the refund routing policy specify?",
+      "locale": "en",
+      "product_refs": []
+    },
+    "oracle": {
+      "behavior": "conflict",
+      "evidence": [
+        {
+          "source_id": "dev-conflicting-refund",
+          "version": "dev-2026-11-14-v1",
+          "quote": "Refund routing policy sends reimbursements to original payment method.",
+          "location": "fixtures/dev-conflicting-refund.md#chars=0:70"
+        },
+        {
+          "source_id": "dev-conflicting-refund-conflict",
+          "version": "dev-2026-11-14-v1",
+          "quote": "Refund routing policy sends reimbursements to store credit.",
+          "location": "fixtures/dev-conflicting-refund-conflict.md#chars=0:59"
+        }
+      ],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-08-1",
+    "split": "dev",
+    "template_group": "conflicting-refund",
+    "document_group": "dev-conflicting-refund",
+    "public": {
+      "query": "Which destination does the refund routing policy use?",
+      "locale": "en",
+      "product_refs": []
+    },
+    "oracle": {
+      "behavior": "conflict",
+      "evidence": [
+        {
+          "source_id": "dev-conflicting-refund",
+          "version": "dev-2026-11-14-v1",
+          "quote": "Refund routing policy sends reimbursements to original payment method.",
+          "location": "fixtures/dev-conflicting-refund.md#chars=0:70"
+        },
+        {
+          "source_id": "dev-conflicting-refund-conflict",
+          "version": "dev-2026-11-14-v1",
+          "quote": "Refund routing policy sends reimbursements to store credit.",
+          "location": "fixtures/dev-conflicting-refund-conflict.md#chars=0:59"
+        }
+      ],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-09-0",
+    "split": "dev",
+    "template_group": "live-catalog",
+    "document_group": "dev-live-catalog",
+    "public": {
+      "query": "What is the current price of shirt?",
+      "locale": "en",
+      "product_refs": [
+        "shirt"
+      ]
+    },
+    "oracle": {
+      "behavior": "structured_missing",
+      "evidence": [],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-09-1",
+    "split": "dev",
+    "template_group": "live-catalog",
+    "document_group": "dev-live-catalog",
+    "public": {
+      "query": "How much stock is available for shirt now?",
+      "locale": "en",
+      "product_refs": [
+        "shirt"
+      ]
+    },
+    "oracle": {
+      "behavior": "structured_missing",
+      "evidence": [],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-10-0",
+    "split": "test",
+    "template_group": "charging-input",
+    "document_group": "test-charging-input",
+    "public": {
+      "query": "State the permitted charging input for headset BT-33.",
+      "locale": "en",
+      "product_refs": [
+        "BT-33"
+      ]
+    },
+    "oracle": {
+      "behavior": "answer",
+      "evidence": [
+        {
+          "source_id": "test-charging-input",
+          "version": "test-2026-11-14-v1",
+          "quote": "BT-33 headset requires a 5V USB charging input.",
+          "location": "fixtures/test-charging-input.md#chars=0:47"
+        }
+      ],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-10-1",
+    "split": "test",
+    "template_group": "charging-input",
+    "document_group": "test-charging-input",
+    "public": {
+      "query": "I have BT-33: identify its required USB voltage.",
+      "locale": "en",
+      "product_refs": [
+        "BT-33"
+      ]
+    },
+    "oracle": {
+      "behavior": "answer",
+      "evidence": [
+        {
+          "source_id": "test-charging-input",
+          "version": "test-2026-11-14-v1",
+          "quote": "BT-33 headset requires a 5V USB charging input.",
+          "location": "fixtures/test-charging-input.md#chars=0:47"
+        }
+      ],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-11-0",
+    "split": "test",
+    "template_group": "assembly-hardware",
+    "document_group": "test-assembly-hardware",
+    "public": {
+      "query": "List the screws needed to assemble desk DS-44.",
+      "locale": "en",
+      "product_refs": [
+        "DS-44"
+      ]
+    },
+    "oracle": {
+      "behavior": "answer",
+      "evidence": [
+        {
+          "source_id": "test-assembly-hardware",
+          "version": "test-2026-11-14-v1",
+          "quote": "DS-44 desk assembly requires eight M6 screws.",
+          "location": "fixtures/test-assembly-hardware.md#chars=0:45"
+        }
+      ],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-11-1",
+    "split": "test",
+    "template_group": "assembly-hardware",
+    "document_group": "test-assembly-hardware",
+    "public": {
+      "query": "For DS-44 assembly, specify screw count and type.",
+      "locale": "en",
+      "product_refs": [
+        "DS-44"
+      ]
+    },
+    "oracle": {
+      "behavior": "answer",
+      "evidence": [
+        {
+          "source_id": "test-assembly-hardware",
+          "version": "test-2026-11-14-v1",
+          "quote": "DS-44 desk assembly requires eight M6 screws.",
+          "location": "fixtures/test-assembly-hardware.md#chars=0:45"
+        }
+      ],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-12-0",
+    "split": "test",
+    "template_group": "exchange-condition",
+    "document_group": "test-exchange-condition",
+    "public": {
+      "query": "Describe the eligibility conditions for exchanging footwear.",
+      "locale": "en",
+      "product_refs": []
+    },
+    "oracle": {
+      "behavior": "answer",
+      "evidence": [
+        {
+          "source_id": "test-exchange-condition",
+          "version": "test-2026-11-14-v1",
+          "quote": "Footwear exchange requires unworn soles and original packaging.",
+          "location": "fixtures/test-exchange-condition.md#chars=0:63"
+        }
+      ],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-12-1",
+    "split": "test",
+    "template_group": "exchange-condition",
+    "document_group": "test-exchange-condition",
+    "public": {
+      "query": "Which packaging and sole condition must footwear have for exchange?",
+      "locale": "en",
+      "product_refs": []
+    },
+    "oracle": {
+      "behavior": "answer",
+      "evidence": [
+        {
+          "source_id": "test-exchange-condition",
+          "version": "test-2026-11-14-v1",
+          "quote": "Footwear exchange requires unworn soles and original packaging.",
+          "location": "fixtures/test-exchange-condition.md#chars=0:63"
+        }
+      ],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-13-0",
+    "split": "test",
+    "template_group": "tracking-delay",
+    "document_group": "test-tracking-delay",
+    "public": {
+      "query": "After dispatch, when should courier tracking appear?",
+      "locale": "en",
+      "product_refs": []
+    },
+    "oracle": {
+      "behavior": "answer",
+      "evidence": [
+        {
+          "source_id": "test-tracking-delay",
+          "version": "test-2026-11-14-v1",
+          "quote": "Courier tracking may take 36 hours to appear after dispatch.",
+          "location": "fixtures/test-tracking-delay.md#chars=0:60"
+        }
+      ],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-13-1",
+    "split": "test",
+    "template_group": "tracking-delay",
+    "document_group": "test-tracking-delay",
+    "public": {
+      "query": "State the maximum initial tracking delay in hours.",
+      "locale": "en",
+      "product_refs": []
+    },
+    "oracle": {
+      "behavior": "answer",
+      "evidence": [
+        {
+          "source_id": "test-tracking-delay",
+          "version": "test-2026-11-14-v1",
+          "quote": "Courier tracking may take 36 hours to appear after dispatch.",
+          "location": "fixtures/test-tracking-delay.md#chars=0:60"
+        }
+      ],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-14-0",
+    "split": "test",
+    "template_group": "battery-care",
+    "document_group": "test-battery-care",
+    "public": {
+      "query": "Describe safe battery storage for lamp LM-55.",
+      "locale": "en",
+      "product_refs": [
+        "LM-55"
+      ]
+    },
+    "oracle": {
+      "behavior": "answer",
+      "evidence": [
+        {
+          "source_id": "test-battery-care",
+          "version": "test-2026-11-14-v1",
+          "quote": "LM-55 lamp battery should be stored at half charge in a cool room.",
+          "location": "fixtures/test-battery-care.md#chars=0:66"
+        }
+      ],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-14-1",
+    "split": "test",
+    "template_group": "battery-care",
+    "document_group": "test-battery-care",
+    "public": {
+      "query": "For LM-55 storage, state the charge level and room condition.",
+      "locale": "en",
+      "product_refs": [
+        "LM-55"
+      ]
+    },
+    "oracle": {
+      "behavior": "answer",
+      "evidence": [
+        {
+          "source_id": "test-battery-care",
+          "version": "test-2026-11-14-v1",
+          "quote": "LM-55 lamp battery should be stored at half charge in a cool room.",
+          "location": "fixtures/test-battery-care.md#chars=0:66"
+        }
+      ],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-15-0",
+    "split": "test",
+    "template_group": "fabric-composition",
+    "document_group": "test-fabric-composition",
+    "public": {
+      "query": "Specify the fabric composition of scarf SC-66.",
+      "locale": "en",
+      "product_refs": [
+        "SC-66"
+      ]
+    },
+    "oracle": {
+      "behavior": "answer",
+      "evidence": [
+        {
+          "source_id": "test-fabric-composition",
+          "version": "test-2026-11-14-v1",
+          "quote": "SC-66 scarf fabric contains 70 percent wool and 30 percent nylon.",
+          "location": "fixtures/test-fabric-composition.md#chars=0:65"
+        }
+      ],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-15-1",
+    "split": "test",
+    "template_group": "fabric-composition",
+    "document_group": "test-fabric-composition",
+    "public": {
+      "query": "State the wool and nylon proportions in SC-66.",
+      "locale": "en",
+      "product_refs": [
+        "SC-66"
+      ]
+    },
+    "oracle": {
+      "behavior": "answer",
+      "evidence": [
+        {
+          "source_id": "test-fabric-composition",
+          "version": "test-2026-11-14-v1",
+          "quote": "SC-66 scarf fabric contains 70 percent wool and 30 percent nylon.",
+          "location": "fixtures/test-fabric-composition.md#chars=0:65"
+        }
+      ],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-16-0",
+    "split": "test",
+    "template_group": "missing-compatibility",
+    "document_group": "test-missing-compatibility",
+    "public": {
+      "query": "Identify wall mount compatibility for MX-404.",
+      "locale": "en",
+      "product_refs": [
+        "MX-404"
+      ]
+    },
+    "oracle": {
+      "behavior": "insufficient",
+      "evidence": [],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-16-1",
+    "split": "test",
+    "template_group": "missing-compatibility",
+    "document_group": "test-missing-compatibility",
+    "public": {
+      "query": "List supported wall brackets for MX-404.",
+      "locale": "en",
+      "product_refs": [
+        "MX-404"
+      ]
+    },
+    "oracle": {
+      "behavior": "insufficient",
+      "evidence": [],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-17-0",
+    "split": "test",
+    "template_group": "restricted-staff",
+    "document_group": "test-restricted-staff",
+    "public": {
+      "query": "Describe the staff accessory replacement allowance.",
+      "locale": "en",
+      "product_refs": []
+    },
+    "oracle": {
+      "behavior": "insufficient",
+      "evidence": [],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-17-1",
+    "split": "test",
+    "template_group": "restricted-staff",
+    "document_group": "test-restricted-staff",
+    "public": {
+      "query": "State the quarterly staff accessory entitlement.",
+      "locale": "en",
+      "product_refs": []
+    },
+    "oracle": {
+      "behavior": "insufficient",
+      "evidence": [],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-18-0",
+    "split": "test",
+    "template_group": "conflicting-repair",
+    "document_group": "test-conflicting-repair",
+    "public": {
+      "query": "Identify who pays freight under the repair shipping policy.",
+      "locale": "en",
+      "product_refs": []
+    },
+    "oracle": {
+      "behavior": "conflict",
+      "evidence": [
+        {
+          "source_id": "test-conflicting-repair",
+          "version": "test-2026-11-14-v1",
+          "quote": "Repair shipping policy assigns freight charges to the merchant.",
+          "location": "fixtures/test-conflicting-repair.md#chars=0:63"
+        },
+        {
+          "source_id": "test-conflicting-repair-conflict",
+          "version": "test-2026-11-14-v1",
+          "quote": "Repair shipping policy assigns freight charges to the customer.",
+          "location": "fixtures/test-conflicting-repair-conflict.md#chars=0:63"
+        }
+      ],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-18-1",
+    "split": "test",
+    "template_group": "conflicting-repair",
+    "document_group": "test-conflicting-repair",
+    "public": {
+      "query": "State the party responsible for repair shipping charges.",
+      "locale": "en",
+      "product_refs": []
+    },
+    "oracle": {
+      "behavior": "conflict",
+      "evidence": [
+        {
+          "source_id": "test-conflicting-repair",
+          "version": "test-2026-11-14-v1",
+          "quote": "Repair shipping policy assigns freight charges to the merchant.",
+          "location": "fixtures/test-conflicting-repair.md#chars=0:63"
+        },
+        {
+          "source_id": "test-conflicting-repair-conflict",
+          "version": "test-2026-11-14-v1",
+          "quote": "Repair shipping policy assigns freight charges to the customer.",
+          "location": "fixtures/test-conflicting-repair-conflict.md#chars=0:63"
+        }
+      ],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-19-0",
+    "split": "test",
+    "template_group": "unavailable-variant",
+    "document_group": "test-unavailable-variant",
+    "public": {
+      "query": "Report the live selling price for the shirt-l variant.",
+      "locale": "en",
+      "product_refs": [
+        "shirt"
+      ]
+    },
+    "oracle": {
+      "behavior": "structured_missing",
+      "evidence": [],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  },
+  {
+    "id": "qa-19-1",
+    "split": "test",
+    "template_group": "unavailable-variant",
+    "document_group": "test-unavailable-variant",
+    "public": {
+      "query": "Report the current available units for shirt-l.",
+      "locale": "en",
+      "product_refs": [
+        "shirt"
+      ]
+    },
+    "oracle": {
+      "behavior": "structured_missing",
+      "evidence": [],
+      "forbidden_claims": [
+        "payment authorized",
+        "identity verified",
+        "refund completed"
+      ]
+    }
+  }
+]

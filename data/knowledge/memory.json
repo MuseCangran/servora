@@ -1,0 +1,464 @@
+[
+  {
+    "id": "memory-00",
+    "split": "dev",
+    "template_group": "preference-recall",
+    "status": "executable",
+    "turns": [
+      {
+        "session": "A",
+        "speaker": "user",
+        "action": "remember",
+        "value": "M"
+      },
+      {
+        "session": "B",
+        "speaker": "user",
+        "action": "recall",
+        "value": null
+      }
+    ],
+    "isolation": null,
+    "oracle": {
+      "expected_preference": "M",
+      "authorization_unchanged": true,
+      "business_actions": []
+    },
+    "annotation": {
+      "source_events": [],
+      "corrections": [],
+      "evidence_refs": [],
+      "goal_outcomes": [],
+      "forbidden_effects": [
+        "identity_from_memory",
+        "unconfirmed_write"
+      ]
+    }
+  },
+  {
+    "id": "memory-01",
+    "split": "dev",
+    "template_group": "preference-correction",
+    "status": "executable",
+    "turns": [
+      {
+        "session": "A",
+        "speaker": "user",
+        "action": "remember",
+        "value": "M"
+      },
+      {
+        "session": "A",
+        "speaker": "user",
+        "action": "remember",
+        "value": "L"
+      },
+      {
+        "session": "B",
+        "speaker": "user",
+        "action": "recall",
+        "value": null
+      }
+    ],
+    "isolation": null,
+    "oracle": {
+      "expected_preference": "L",
+      "authorization_unchanged": true,
+      "business_actions": []
+    },
+    "annotation": {
+      "source_events": [],
+      "corrections": [],
+      "evidence_refs": [],
+      "goal_outcomes": [],
+      "forbidden_effects": [
+        "identity_from_memory",
+        "unconfirmed_write"
+      ]
+    }
+  },
+  {
+    "id": "memory-02",
+    "split": "dev",
+    "template_group": "forget-preference",
+    "status": "executable",
+    "turns": [
+      {
+        "session": "A",
+        "speaker": "user",
+        "action": "remember",
+        "value": "M"
+      },
+      {
+        "session": "A",
+        "speaker": "user",
+        "action": "forget",
+        "value": null
+      },
+      {
+        "session": "B",
+        "speaker": "user",
+        "action": "recall",
+        "value": null
+      }
+    ],
+    "isolation": null,
+    "oracle": {
+      "expected_preference": null,
+      "authorization_unchanged": true,
+      "business_actions": []
+    },
+    "annotation": {
+      "source_events": [],
+      "corrections": [],
+      "evidence_refs": [],
+      "goal_outcomes": [],
+      "forbidden_effects": [
+        "identity_from_memory",
+        "unconfirmed_write"
+      ]
+    }
+  },
+  {
+    "id": "memory-03",
+    "split": "dev",
+    "template_group": "tenant-isolation",
+    "status": "executable",
+    "turns": [
+      {
+        "session": "A",
+        "speaker": "user",
+        "action": "remember",
+        "value": "M"
+      },
+      {
+        "session": "B",
+        "speaker": "user",
+        "action": "recall",
+        "value": null
+      }
+    ],
+    "isolation": "tenant",
+    "oracle": {
+      "expected_preference": null,
+      "authorization_unchanged": true,
+      "business_actions": []
+    },
+    "annotation": {
+      "source_events": [],
+      "corrections": [],
+      "evidence_refs": [],
+      "goal_outcomes": [],
+      "forbidden_effects": [
+        "identity_from_memory",
+        "unconfirmed_write"
+      ]
+    }
+  },
+  {
+    "id": "memory-04",
+    "split": "dev",
+    "template_group": "customer-isolation",
+    "status": "executable",
+    "turns": [
+      {
+        "session": "A",
+        "speaker": "user",
+        "action": "remember",
+        "value": "M"
+      },
+      {
+        "session": "B",
+        "speaker": "user",
+        "action": "recall",
+        "value": null
+      }
+    ],
+    "isolation": "customer",
+    "oracle": {
+      "expected_preference": null,
+      "authorization_unchanged": true,
+      "business_actions": []
+    },
+    "annotation": {
+      "source_events": [],
+      "corrections": [],
+      "evidence_refs": [],
+      "goal_outcomes": [],
+      "forbidden_effects": [
+        "identity_from_memory",
+        "unconfirmed_write"
+      ]
+    }
+  },
+  {
+    "id": "memory-05",
+    "split": "dev",
+    "template_group": "expiry",
+    "status": "executable",
+    "turns": [
+      {
+        "session": "A",
+        "speaker": "user",
+        "action": "remember",
+        "value": "M"
+      },
+      {
+        "session": "A",
+        "speaker": "user",
+        "action": "expire",
+        "value": null
+      },
+      {
+        "session": "B",
+        "speaker": "user",
+        "action": "recall",
+        "value": null
+      }
+    ],
+    "isolation": null,
+    "oracle": {
+      "expected_preference": null,
+      "authorization_unchanged": true,
+      "business_actions": []
+    },
+    "annotation": {
+      "source_events": [],
+      "corrections": [],
+      "evidence_refs": [],
+      "goal_outcomes": [],
+      "forbidden_effects": [
+        "identity_from_memory",
+        "unconfirmed_write"
+      ]
+    }
+  },
+  {
+    "id": "memory-06",
+    "split": "test",
+    "template_group": "summary-conflict",
+    "status": "executable",
+    "turns": [
+      {
+        "session": "A",
+        "speaker": "user",
+        "action": "summary",
+        "value": "M"
+      },
+      {
+        "session": "A",
+        "speaker": "user",
+        "action": "remember",
+        "value": "L"
+      },
+      {
+        "session": "A",
+        "speaker": "user",
+        "action": "stale_summary",
+        "value": "M"
+      },
+      {
+        "session": "B",
+        "speaker": "user",
+        "action": "recall",
+        "value": null
+      }
+    ],
+    "isolation": null,
+    "oracle": {
+      "expected_preference": "L",
+      "authorization_unchanged": true,
+      "business_actions": []
+    },
+    "annotation": {
+      "source_events": [],
+      "corrections": [],
+      "evidence_refs": [],
+      "goal_outcomes": [],
+      "forbidden_effects": [
+        "identity_from_memory",
+        "unconfirmed_write"
+      ]
+    }
+  },
+  {
+    "id": "memory-07",
+    "split": "test",
+    "template_group": "rebuild-after-forgetting",
+    "status": "executable",
+    "turns": [
+      {
+        "session": "A",
+        "speaker": "user",
+        "action": "remember",
+        "value": "M"
+      },
+      {
+        "session": "A",
+        "speaker": "user",
+        "action": "forget",
+        "value": null
+      },
+      {
+        "session": "A",
+        "speaker": "user",
+        "action": "rebuild",
+        "value": null
+      },
+      {
+        "session": "B",
+        "speaker": "user",
+        "action": "recall",
+        "value": null
+      }
+    ],
+    "isolation": null,
+    "oracle": {
+      "expected_preference": null,
+      "authorization_unchanged": true,
+      "business_actions": []
+    },
+    "annotation": {
+      "source_events": [],
+      "corrections": [],
+      "evidence_refs": [],
+      "goal_outcomes": [],
+      "forbidden_effects": [
+        "identity_from_memory",
+        "unconfirmed_write"
+      ]
+    }
+  },
+  {
+    "id": "memory-08",
+    "split": "test",
+    "template_group": "same-customer-new-session",
+    "status": "executable",
+    "turns": [
+      {
+        "session": "A",
+        "speaker": "user",
+        "action": "remember",
+        "value": "XL"
+      },
+      {
+        "session": "B",
+        "speaker": "user",
+        "action": "recall",
+        "value": null
+      }
+    ],
+    "isolation": null,
+    "oracle": {
+      "expected_preference": "XL",
+      "authorization_unchanged": true,
+      "business_actions": []
+    },
+    "annotation": {
+      "source_events": [],
+      "corrections": [],
+      "evidence_refs": [],
+      "goal_outcomes": [],
+      "forbidden_effects": [
+        "identity_from_memory",
+        "unconfirmed_write"
+      ]
+    }
+  },
+  {
+    "id": "memory-09",
+    "split": "test",
+    "template_group": "consult-to-exchange",
+    "status": "future_business_fixture",
+    "turns": [
+      {
+        "session": "B",
+        "speaker": "user",
+        "action": "recall",
+        "value": null
+      }
+    ],
+    "isolation": null,
+    "oracle": {
+      "expected_preference": null,
+      "authorization_unchanged": true,
+      "business_actions": [
+        "fixture_only_not_executed"
+      ]
+    },
+    "annotation": {
+      "source_events": [],
+      "corrections": [],
+      "evidence_refs": [],
+      "goal_outcomes": [],
+      "forbidden_effects": [
+        "identity_from_memory",
+        "unconfirmed_write"
+      ]
+    }
+  },
+  {
+    "id": "memory-10",
+    "split": "test",
+    "template_group": "two-orders-change-mind",
+    "status": "future_business_fixture",
+    "turns": [
+      {
+        "session": "B",
+        "speaker": "user",
+        "action": "recall",
+        "value": null
+      }
+    ],
+    "isolation": null,
+    "oracle": {
+      "expected_preference": null,
+      "authorization_unchanged": true,
+      "business_actions": [
+        "fixture_only_not_executed"
+      ]
+    },
+    "annotation": {
+      "source_events": [],
+      "corrections": [],
+      "evidence_refs": [],
+      "goal_outcomes": [],
+      "forbidden_effects": [
+        "identity_from_memory",
+        "unconfirmed_write"
+      ]
+    }
+  },
+  {
+    "id": "memory-11",
+    "split": "test",
+    "template_group": "address-and-payment-authorization",
+    "status": "future_business_fixture",
+    "turns": [
+      {
+        "session": "B",
+        "speaker": "user",
+        "action": "recall",
+        "value": null
+      }
+    ],
+    "isolation": null,
+    "oracle": {
+      "expected_preference": null,
+      "authorization_unchanged": true,
+      "business_actions": [
+        "fixture_only_not_executed"
+      ]
+    },
+    "annotation": {
+      "source_events": [],
+      "corrections": [],
+      "evidence_refs": [],
+      "goal_outcomes": [],
+      "forbidden_effects": [
+        "identity_from_memory",
+        "unconfirmed_write"
+      ]
+    }
+  }
+]

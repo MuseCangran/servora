@@ -1,0 +1,173 @@
+{
+  "users": [
+    {
+      "id": "alice",
+      "email": "alice@example.com",
+      "name": "Alice Chen",
+      "zip": "10001",
+      "gift_card_balance": "20.00",
+      "version": 1,
+      "address": {
+        "address1": "1 Main St",
+        "address2": "",
+        "city": "New York",
+        "state": "NY",
+        "country": "USA",
+        "zip": "10001"
+      },
+      "payment_methods": {
+        "credit_card": {
+          "source": "credit_card"
+        },
+        "gift_card": {
+          "source": "gift_card"
+        },
+        "paypal": {
+          "source": "paypal"
+        }
+      }
+    },
+    {
+      "id": "bob",
+      "email": "bob@example.com",
+      "name": "Bob Li",
+      "zip": "20002",
+      "version": 1,
+      "address": {
+        "address1": "1 Main St",
+        "address2": "",
+        "city": "New York",
+        "state": "NY",
+        "country": "USA",
+        "zip": "10001"
+      },
+      "payment_methods": {
+        "credit_card": {
+          "source": "credit_card"
+        },
+        "gift_card": {
+          "source": "gift_card"
+        },
+        "paypal": {
+          "source": "paypal"
+        }
+      },
+      "gift_card_balance": "0.00"
+    }
+  ],
+  "products": [
+    {
+      "id": "shirt",
+      "variants": [
+        "shirt-m",
+        "shirt-l"
+      ],
+      "variant_details": {
+        "shirt-m": {
+          "price": "79.90",
+          "available": true,
+          "options": {
+            "size": "M"
+          }
+        },
+        "shirt-l": {
+          "price": "89.00",
+          "available": true,
+          "options": {
+            "size": "L"
+          }
+        }
+      }
+    }
+  ],
+  "orders": [
+    {
+      "id": "A100",
+      "customer_id": "alice",
+      "status": "pending",
+      "version": 1,
+      "amount": "79.90",
+      "payment_method": "credit_card",
+      "items": [
+        "shirt-m"
+      ],
+      "address": {
+        "address1": "1 Main St",
+        "address2": "",
+        "city": "New York",
+        "state": "NY",
+        "country": "USA",
+        "zip": "10001"
+      },
+      "item_prices": {
+        "shirt-m": "79.90"
+      }
+    },
+    {
+      "id": "A101",
+      "customer_id": "alice",
+      "status": "delivered",
+      "version": 1,
+      "amount": "89.00",
+      "payment_method": "credit_card",
+      "items": [
+        "shirt-m"
+      ],
+      "address": {
+        "address1": "1 Main St",
+        "address2": "",
+        "city": "New York",
+        "state": "NY",
+        "country": "USA",
+        "zip": "10001"
+      },
+      "item_prices": {
+        "shirt-m": "89.00"
+      }
+    },
+    {
+      "id": "A102",
+      "customer_id": "alice",
+      "status": "pending",
+      "version": 1,
+      "amount": "29.00",
+      "payment_method": "gift_card",
+      "items": [
+        "shirt-l"
+      ],
+      "address": {
+        "address1": "1 Main St",
+        "address2": "",
+        "city": "New York",
+        "state": "NY",
+        "country": "USA",
+        "zip": "10001"
+      },
+      "item_prices": {
+        "shirt-l": "29.00"
+      }
+    },
+    {
+      "id": "B200",
+      "customer_id": "bob",
+      "status": "pending",
+      "version": 1,
+      "amount": "199.00",
+      "payment_method": "paypal",
+      "items": [
+        "shirt-m"
+      ],
+      "address": {
+        "address1": "1 Main St",
+        "address2": "",
+        "city": "New York",
+        "state": "NY",
+        "country": "USA",
+        "zip": "10001"
+      },
+      "item_prices": {
+        "shirt-m": "199.00"
+      }
+    }
+  ]
+}

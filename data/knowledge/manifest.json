@@ -1,0 +1,19 @@
+{
+  "schema": "servora-components-v1",
+  "created": "2026-11-14",
+  "qa": {
+    "dev": 20,
+    "test": 20
+  },
+  "memory": {
+    "dev": 6,
+    "test": 6
+  },
+  "split_rule": "template families and source document version groups are disjoint; no test tuning",
+  "files": {
+    "documents.json": "753b4a5463d0b4577c3eedd067ac73ce87a44ce87e3f42a18dcfcafd5e755750",
+    "qa.json": "62e722cd30b0b864540699e14abe488f0a4da077ce52bceaa832067366dfc7f7",
+    "memory.json": "ff336b9988528fe72854f54f26a183a5b6bd990d6e536294b0db417be964b373"
+  },
+  "test_status": "frozen_not_run"
+}

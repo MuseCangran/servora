@@ -1,0 +1,265 @@
+{
+  "get_product": {
+    "properties": {
+      "scope": {
+        "additionalProperties": true,
+        "title": "Scope",
+        "type": "object"
+      },
+      "product_id": {
+        "title": "Product Id",
+        "type": "string"
+      }
+    },
+    "required": [
+      "scope",
+      "product_id"
+    ],
+    "title": "get_productArguments",
+    "type": "object"
+  },
+  "verify_identity": {
+    "properties": {
+      "scope": {
+        "additionalProperties": true,
+        "title": "Scope",
+        "type": "object"
+      },
+      "email": {
+        "default": "",
+        "title": "Email",
+        "type": "string"
+      },
+      "name": {
+        "default": "",
+        "title": "Name",
+        "type": "string"
+      },
+      "zip_code": {
+        "default": "",
+        "title": "Zip Code",
+        "type": "string"
+      }
+    },
+    "required": [
+      "scope"
+    ],
+    "title": "verify_identityArguments",
+    "type": "object"
+  },
+  "get_order": {
+    "properties": {
+      "scope": {
+        "additionalProperties": true,
+        "title": "Scope",
+        "type": "object"
+      },
+      "order_id": {
+        "title": "Order Id",
+        "type": "string"
+      }
+    },
+    "required": [
+      "scope",
+      "order_id"
+    ],
+    "title": "get_orderArguments",
+    "type": "object"
+  },
+  "list_orders": {
+    "properties": {
+      "scope": {
+        "additionalProperties": true,
+        "title": "Scope",
+        "type": "object"
+      }
+    },
+    "required": [
+      "scope"
+    ],
+    "title": "list_ordersArguments",
+    "type": "object"
+  },
+  "prepare_cancel": {
+    "properties": {
+      "scope": {
+        "additionalProperties": true,
+        "title": "Scope",
+        "type": "object"
+      },
+      "order_id": {
+        "title": "Order Id",
+        "type": "string"
+      },
+      "reason": {
+        "title": "Reason",
+        "type": "string"
+      }
+    },
+    "required": [
+      "scope",
+      "order_id",
+      "reason"
+    ],
+    "title": "prepare_cancelArguments",
+    "type": "object"
+  },
+  "cancel_order": {
+    "properties": {
+      "scope": {
+        "additionalProperties": true,
+        "title": "Scope",
+        "type": "object"
+      },
+      "operation_id": {
+        "title": "Operation Id",
+        "type": "string"
+      },
+      "approval": {
+        "additionalProperties": true,
+        "title": "Approval",
+        "type": "object"
+      },
+      "signature": {
+        "title": "Signature",
+        "type": "string"
+      },
+      "order_id": {
+        "title": "Order Id",
+        "type": "string"
+      },
+      "reason": {
+        "title": "Reason",
+        "type": "string"
+      }
+    },
+    "required": [
+      "scope",
+      "operation_id",
+      "approval",
+      "signature",
+      "order_id",
+      "reason"
+    ],
+    "title": "cancel_orderArguments",
+    "type": "object"
+  },
+  "lookup_operation": {
+    "properties": {
+      "scope": {
+        "additionalProperties": true,
+        "title": "Scope",
+        "type": "object"
+      },
+      "operation_id": {
+        "title": "Operation Id",
+        "type": "string"
+      }
+    },
+    "required": [
+      "scope",
+      "operation_id"
+    ],
+    "title": "lookup_operationArguments",
+    "type": "object"
+  },
+  "get_user": {
+    "properties": {
+      "scope": {
+        "additionalProperties": true,
+        "title": "Scope",
+        "type": "object"
+      }
+    },
+    "required": [
+      "scope"
+    ],
+    "title": "get_userArguments",
+    "type": "object"
+  },
+  "prepare_operation": {
+    "properties": {
+      "scope": {
+        "additionalProperties": true,
+        "title": "Scope",
+        "type": "object"
+      },
+      "action": {
+        "title": "Action",
+        "type": "string"
+      },
+      "arguments": {
+        "additionalProperties": true,
+        "title": "Arguments",
+        "type": "object"
+      }
+    },
+    "required": [
+      "scope",
+      "action",
+      "arguments"
+    ],
+    "title": "prepare_operationArguments",
+    "type": "object"
+  },
+  "execute_operation": {
+    "properties": {
+      "scope": {
+        "additionalProperties": true,
+        "title": "Scope",
+        "type": "object"
+      },
+      "operation_id": {
+        "title": "Operation Id",
+        "type": "string"
+      },
+      "approval": {
+        "additionalProperties": true,
+        "title": "Approval",
+        "type": "object"
+      },
+      "signature": {
+        "title": "Signature",
+        "type": "string"
+      },
+      "action": {
+        "title": "Action",
+        "type": "string"
+      },
+      "arguments": {
+        "additionalProperties": true,
+        "title": "Arguments",
+        "type": "object"
+      }
+    },
+    "required": [
+      "scope",
+      "operation_id",
+      "approval",
+      "signature",
+      "action",
+      "arguments"
+    ],
+    "title": "execute_operationArguments",
+    "type": "object"
+  },
+  "withdraw_operation": {
+    "properties": {
+      "scope": {
+        "additionalProperties": true,
+        "title": "Scope",
+        "type": "object"
+      },
+      "operation_id": {
+        "title": "Operation Id",
+        "type": "string"
+      }
+    },
+    "required": [
+      "scope",
+      "operation_id"
+    ],
+    "title": "withdraw_operationArguments",
+    "type": "object"
+  }
+}

@@ -1,0 +1,11 @@
+# Effective environment entry: scripts/servora.sh api
+profile: demo
+provider: scripted
+state_directory: .runtime/demo
+api: 127.0.0.1:18081
+frontend: 127.0.0.1:15174
+workers: 1
+model_calls_per_request: 12
+tool_calls_per_request: 20
+context_bytes_with_output_and_margin: 32000
+active_seconds: 120

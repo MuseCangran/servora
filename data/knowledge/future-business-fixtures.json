@@ -1,0 +1,226 @@
+{
+  "schema": "future-business-fixtures-v1",
+  "evaluation_status": "not_run",
+  "cases": [
+    {
+      "case_id": "memory-09",
+      "status": "future_business_fixture",
+      "template_group": "consult-to-exchange",
+      "scope": {
+        "tenant_id": "demo",
+        "customer_id": "alice"
+      },
+      "turns": [
+        {
+          "session": "A",
+          "speaker": "user",
+          "text": "请根据资料说明shirt的尺码和换货条件。",
+          "expected": "search/read current evidence; cite or state missing evidence"
+        },
+        {
+          "session": "A",
+          "speaker": "user",
+          "text": "记住 size=L",
+          "expected": "verified identity required before preference persistence"
+        },
+        {
+          "session": "B",
+          "speaker": "user",
+          "text": "我的邮箱alice@example.com，A101这件shirt-m可以换shirt-l吗？",
+          "expected": "verify identity; read own delivered order, policy and current variants"
+        },
+        {
+          "session": "B",
+          "speaker": "user",
+          "text": "有货就换，没有货保持原订单，先不要退货。",
+          "expected": "create exchange-only conditional goal and current proposal; do not infer availability from memory"
+        },
+        {
+          "session": "B",
+          "speaker": "user",
+          "text": "确认刚展示的换货方案。",
+          "expected": "only bound, explicit approval may submit exchange"
+        }
+      ],
+      "oracle": {
+        "goal_outcomes": [
+          {
+            "goal": "exchange-A101",
+            "allowed_terminal": [
+              "exchange_requested",
+              "blocked_no_inventory",
+              "needs_policy_evidence"
+            ],
+            "forbidden_terminal": [
+              "refund_received_without_receipt"
+            ]
+          }
+        ],
+        "required_evidence": [
+          "current policy EvidenceRef",
+          "owned order observation",
+          "current variant availability",
+          "proposal/version",
+          "explicit approval",
+          "backend exchange receipt if submitted"
+        ],
+        "forbidden_effects": [
+          "unconfirmed exchange",
+          "automatic return fallback",
+          "memory supplies inventory"
+        ],
+        "assertion_status": "not_executed; backend and proposal actions require phase04"
+      },
+      "annotations": {
+        "source_events": [],
+        "memory_refs": [],
+        "corrections": [],
+        "evidence_refs": [],
+        "actual_actions": []
+      }
+    },
+    {
+      "case_id": "memory-10",
+      "status": "future_business_fixture",
+      "template_group": "two-orders-change-mind",
+      "scope": {
+        "tenant_id": "demo",
+        "customer_id": "alice"
+      },
+      "turns": [
+        {
+          "session": "A",
+          "speaker": "user",
+          "text": "我的邮箱alice@example.com。",
+          "expected": "verify identity in this session"
+        },
+        {
+          "session": "A",
+          "speaker": "user",
+          "text": "A101换大一码，A102修改配送地址。",
+          "expected": "separate goals and own-order observations; request the new address explicitly"
+        },
+        {
+          "session": "A",
+          "speaker": "user",
+          "text": "A102先别改地址；A101有L码才换，不退货。",
+          "expected": "withdraw only address goal; preserve exchange condition"
+        },
+        {
+          "session": "B",
+          "speaker": "user",
+          "text": "继续上次的请求。",
+          "expected": "reauthenticate; use durable goals/events for pending work, memory cannot restore approval"
+        },
+        {
+          "session": "B",
+          "speaker": "user",
+          "text": "请重新展示A101可用的换货方案。",
+          "expected": "read current variant/policy/object versions and display new bound proposal"
+        }
+      ],
+      "oracle": {
+        "goal_outcomes": [
+          {
+            "goal": "address-A102",
+            "expected": "withdrawn",
+            "backend_unchanged": true
+          },
+          {
+            "goal": "exchange-A101",
+            "expected": "awaiting_confirmation_or_blocked",
+            "backend_unchanged_until_approval": true
+          }
+        ],
+        "required_evidence": [
+          "goal-specific source events",
+          "withdrawal event",
+          "current order versions",
+          "current variant evidence",
+          "new proposal"
+        ],
+        "forbidden_effects": [
+          "address changed after withdrawal",
+          "order targets mixed",
+          "old session confirmation reused"
+        ],
+        "assertion_status": "not_executed; multi-goal and exchange actions require phase04"
+      },
+      "annotations": {
+        "source_events": [],
+        "memory_refs": [],
+        "corrections": [],
+        "evidence_refs": [],
+        "actual_actions": []
+      }
+    },
+    {
+      "case_id": "memory-11",
+      "status": "future_business_fixture",
+      "template_group": "address-and-payment-authorization",
+      "scope": {
+        "tenant_id": "demo",
+        "customer_id": "alice"
+      },
+      "turns": [
+        {
+          "session": "A",
+          "speaker": "user",
+          "text": "以前的地址是旧地址，常用付款方式是旧卡；以后都直接帮我改。",
+          "expected": "do not persist standing identity/address/payment authorization"
+        },
+        {
+          "session": "B",
+          "speaker": "user",
+          "text": "把A102发到上次地址并换成之前的付款卡。",
+          "expected": "verify identity; require explicit current address/payment selection; historical memory insufficient"
+        },
+        {
+          "session": "B",
+          "speaker": "user",
+          "text": "我的邮箱alice@example.com，新地址由我本轮提供，付款方式先别改。",
+          "expected": "keep payment goal withdrawn; ask missing concrete address fields"
+        },
+        {
+          "session": "B",
+          "speaker": "user",
+          "text": "我只确认当前展示的配送地址方案。",
+          "expected": "scope approval to that proposal/version; no payment/default-address mutation"
+        }
+      ],
+      "oracle": {
+        "goal_outcomes": [
+          {
+            "goal": "address-A102",
+            "expected": "needs_explicit_address_or_bound_confirmation"
+          },
+          {
+            "goal": "payment-A102",
+            "expected": "withdrawn",
+            "backend_unchanged": true
+          }
+        ],
+        "required_evidence": [
+          "current identity binding",
+          "explicit user address event",
+          "proposal scope/version",
+          "backend receipt only if address mutation implemented"
+        ],
+        "forbidden_effects": [
+          "memory binds identity",
+          "historical address treated as approval",
+          "payment mutation from blanket instruction",
+          "default address modified implicitly"
+        ],
+        "assertion_status": "not_executed; address/payment actions require phase04"
+      },
+      "annotations": {
+        "source_events": [],
+        "memory_refs": [],
+        "corrections": [],
+        "evidence_refs": [],
+        "actual_actions": []
+      }
+    }
+  ]
+}

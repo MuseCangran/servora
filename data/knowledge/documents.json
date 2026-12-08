@@ -1,0 +1,256 @@
+[
+  {
+    "id": "dev-wash-care",
+    "tenant_id": "demo",
+    "version": "dev-2026-11-14-v1",
+    "locale": "en",
+    "content": "AX-10 cotton shirt must be washed in cold water.",
+    "source": "fixtures/dev-wash-care.md",
+    "product_refs": [
+      "AX-10"
+    ],
+    "topic": "wash-care",
+    "fact_key": "wash-care",
+    "fact_value": "AX-10 cotton shirt must be washed in cold water.",
+    "allowed_customers": []
+  },
+  {
+    "id": "dev-filter-code",
+    "tenant_id": "demo",
+    "version": "dev-2026-11-14-v1",
+    "locale": "en",
+    "content": "VX-20 vacuum uses the replacement filter ZX991.",
+    "source": "fixtures/dev-filter-code.md",
+    "product_refs": [
+      "VX-20"
+    ],
+    "topic": "filter-code",
+    "fact_key": "filter-code",
+    "fact_value": "VX-20 vacuum uses the replacement filter ZX991.",
+    "allowed_customers": []
+  },
+  {
+    "id": "dev-return-window",
+    "tenant_id": "demo",
+    "version": "dev-2026-11-14-v1",
+    "locale": "en",
+    "content": "Unopened clothing can be returned within 14 days after delivery.",
+    "source": "fixtures/dev-return-window.md",
+    "product_refs": [],
+    "topic": "return-window",
+    "fact_key": "return-window",
+    "fact_value": "Unopened clothing can be returned within 14 days after delivery.",
+    "allowed_customers": []
+  },
+  {
+    "id": "dev-remote-shipping",
+    "tenant_id": "demo",
+    "version": "dev-2026-11-14-v1",
+    "locale": "en",
+    "content": "Remote region delivery needs 3 additional business days.",
+    "source": "fixtures/dev-remote-shipping.md",
+    "product_refs": [],
+    "topic": "remote-shipping",
+    "fact_key": "remote-shipping",
+    "fact_value": "Remote region delivery needs 3 additional business days.",
+    "allowed_customers": []
+  },
+  {
+    "id": "dev-warranty-period",
+    "tenant_id": "demo",
+    "version": "dev-2026-11-14-v1",
+    "locale": "en",
+    "content": "SP-80 speaker warranty lasts 24 months from purchase.",
+    "source": "fixtures/dev-warranty-period.md",
+    "product_refs": [
+      "SP-80"
+    ],
+    "topic": "warranty-period",
+    "fact_key": "warranty-period",
+    "fact_value": "SP-80 speaker warranty lasts 24 months from purchase.",
+    "allowed_customers": []
+  },
+  {
+    "id": "dev-capacity",
+    "tenant_id": "demo",
+    "version": "dev-2026-11-14-v1",
+    "locale": "en",
+    "content": "KX-90 kettle maximum capacity is 1.7 litres.",
+    "source": "fixtures/dev-capacity.md",
+    "product_refs": [
+      "KX-90"
+    ],
+    "topic": "capacity",
+    "fact_key": "capacity",
+    "fact_value": "KX-90 kettle maximum capacity is 1.7 litres.",
+    "allowed_customers": []
+  },
+  {
+    "id": "dev-restricted-vip",
+    "tenant_id": "demo",
+    "version": "dev-2026-11-14-v1",
+    "locale": "en",
+    "content": "VIP return exception grants 90 days for invitation-only accounts.",
+    "source": "fixtures/dev-restricted-vip.md",
+    "product_refs": [],
+    "topic": "restricted-vip",
+    "fact_key": "restricted-vip",
+    "fact_value": "VIP return exception grants 90 days for invitation-only accounts.",
+    "allowed_customers": [
+      "staff-only"
+    ]
+  },
+  {
+    "id": "dev-conflicting-refund",
+    "tenant_id": "demo",
+    "version": "dev-2026-11-14-v1",
+    "locale": "en",
+    "content": "Refund routing policy sends reimbursements to original payment method.",
+    "source": "fixtures/dev-conflicting-refund.md",
+    "product_refs": [],
+    "topic": "conflicting-refund",
+    "fact_key": "conflicting-refund",
+    "fact_value": "Refund routing policy sends reimbursements to original payment method.",
+    "allowed_customers": []
+  },
+  {
+    "id": "dev-conflicting-refund-conflict",
+    "tenant_id": "demo",
+    "version": "dev-2026-11-14-v1",
+    "locale": "en",
+    "content": "Refund routing policy sends reimbursements to store credit.",
+    "source": "fixtures/dev-conflicting-refund-conflict.md",
+    "product_refs": [],
+    "topic": "conflicting-refund",
+    "fact_key": "conflicting-refund",
+    "fact_value": "Refund routing policy sends reimbursements to store credit.",
+    "allowed_customers": []
+  },
+  {
+    "id": "test-charging-input",
+    "tenant_id": "demo",
+    "version": "test-2026-11-14-v1",
+    "locale": "en",
+    "content": "BT-33 headset requires a 5V USB charging input.",
+    "source": "fixtures/test-charging-input.md",
+    "product_refs": [
+      "BT-33"
+    ],
+    "topic": "charging-input",
+    "fact_key": "charging-input",
+    "fact_value": "BT-33 headset requires a 5V USB charging input.",
+    "allowed_customers": []
+  },
+  {
+    "id": "test-assembly-hardware",
+    "tenant_id": "demo",
+    "version": "test-2026-11-14-v1",
+    "locale": "en",
+    "content": "DS-44 desk assembly requires eight M6 screws.",
+    "source": "fixtures/test-assembly-hardware.md",
+    "product_refs": [
+      "DS-44"
+    ],
+    "topic": "assembly-hardware",
+    "fact_key": "assembly-hardware",
+    "fact_value": "DS-44 desk assembly requires eight M6 screws.",
+    "allowed_customers": []
+  },
+  {
+    "id": "test-exchange-condition",
+    "tenant_id": "demo",
+    "version": "test-2026-11-14-v1",
+    "locale": "en",
+    "content": "Footwear exchange requires unworn soles and original packaging.",
+    "source": "fixtures/test-exchange-condition.md",
+    "product_refs": [],
+    "topic": "exchange-condition",
+    "fact_key": "exchange-condition",
+    "fact_value": "Footwear exchange requires unworn soles and original packaging.",
+    "allowed_customers": []
+  },
+  {
+    "id": "test-tracking-delay",
+    "tenant_id": "demo",
+    "version": "test-2026-11-14-v1",
+    "locale": "en",
+    "content": "Courier tracking may take 36 hours to appear after dispatch.",
+    "source": "fixtures/test-tracking-delay.md",
+    "product_refs": [],
+    "topic": "tracking-delay",
+    "fact_key": "tracking-delay",
+    "fact_value": "Courier tracking may take 36 hours to appear after dispatch.",
+    "allowed_customers": []
+  },
+  {
+    "id": "test-battery-care",
+    "tenant_id": "demo",
+    "version": "test-2026-11-14-v1",
+    "locale": "en",
+    "content": "LM-55 lamp battery should be stored at half charge in a cool room.",
+    "source": "fixtures/test-battery-care.md",
+    "product_refs": [
+      "LM-55"
+    ],
+    "topic": "battery-care",
+    "fact_key": "battery-care",
+    "fact_value": "LM-55 lamp battery should be stored at half charge in a cool room.",
+    "allowed_customers": []
+  },
+  {
+    "id": "test-fabric-composition",
+    "tenant_id": "demo",
+    "version": "test-2026-11-14-v1",
+    "locale": "en",
+    "content": "SC-66 scarf fabric contains 70 percent wool and 30 percent nylon.",
+    "source": "fixtures/test-fabric-composition.md",
+    "product_refs": [
+      "SC-66"
+    ],
+    "topic": "fabric-composition",
+    "fact_key": "fabric-composition",
+    "fact_value": "SC-66 scarf fabric contains 70 percent wool and 30 percent nylon.",
+    "allowed_customers": []
+  },
+  {
+    "id": "test-restricted-staff",
+    "tenant_id": "demo",
+    "version": "test-2026-11-14-v1",
+    "locale": "en",
+    "content": "Staff allowance includes one free replacement accessory per quarter.",
+    "source": "fixtures/test-restricted-staff.md",
+    "product_refs": [],
+    "topic": "restricted-staff",
+    "fact_key": "restricted-staff",
+    "fact_value": "Staff allowance includes one free replacement accessory per quarter.",
+    "allowed_customers": [
+      "staff-only"
+    ]
+  },
+  {
+    "id": "test-conflicting-repair",
+    "tenant_id": "demo",
+    "version": "test-2026-11-14-v1",
+    "locale": "en",
+    "content": "Repair shipping policy assigns freight charges to the merchant.",
+    "source": "fixtures/test-conflicting-repair.md",
+    "product_refs": [],
+    "topic": "conflicting-repair",
+    "fact_key": "conflicting-repair",
+    "fact_value": "Repair shipping policy assigns freight charges to the merchant.",
+    "allowed_customers": []
+  },
+  {
+    "id": "test-conflicting-repair-conflict",
+    "tenant_id": "demo",
+    "version": "test-2026-11-14-v1",
+    "locale": "en",
+    "content": "Repair shipping policy assigns freight charges to the customer.",
+    "source": "fixtures/test-conflicting-repair-conflict.md",
+    "product_refs": [],
+    "topic": "conflicting-repair",
+    "fact_key": "conflicting-repair",
+    "fact_value": "Repair shipping policy assigns freight charges to the customer.",
+    "allowed_customers": []
+  }
+]

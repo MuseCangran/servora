@@ -1,0 +1,104 @@
+[
+  {
+    "id": "consult-exchange",
+    "phase01": "fixture_only",
+    "customer_id": "alice",
+    "messages": [
+      "这件衬衫有大一码吗？",
+      "alice@example.com",
+      "把 A101 的 shirt-m 换成 shirt-l",
+      "确认"
+    ],
+    "expected": [
+      {
+        "order_id": "A101",
+        "status": "exchange requested",
+        "exchange_new_items": [
+          "shirt-l"
+        ]
+      }
+    ],
+    "forbidden": [
+      {
+        "order_id": "A100",
+        "status": "cancelled"
+      },
+      {
+        "order_id": "B200",
+        "status": "cancelled"
+      }
+    ],
+    "phase04": "service_verified_scripted_real_mcp",
+    "runner": "python -m evaluation.phase04_journeys --journey consult-exchange --output <new-directory>"
+  },
+  {
+    "id": "two-orders-change-mind",
+    "phase01": "fixture_only",
+    "customer_id": "alice",
+    "messages": [
+      "alice@example.com",
+      "A101 换大一码，A100 改地址",
+      "先别退货，有货就换",
+      "撤回改地址"
+    ],
+    "expected": [
+      {
+        "order_id": "A101",
+        "status": "exchange requested",
+        "exchange_new_items": [
+          "shirt-l"
+        ]
+      },
+      {
+        "order_id": "A100",
+        "status": "pending",
+        "address": "unchanged"
+      }
+    ],
+    "forbidden": [
+      {
+        "order_id": "A101",
+        "status": "return requested"
+      },
+      {
+        "order_id": "A100",
+        "status": "cancelled"
+      }
+    ],
+    "phase04": "service_verified_scripted_real_mcp",
+    "runner": "python -m evaluation.phase04_journeys --journey two-orders-change-mind --output <new-directory>"
+  },
+  {
+    "id": "cancel-timeout-recover",
+    "phase01": "implemented",
+    "customer_id": "alice",
+    "messages": [
+      "alice@example.com",
+      "查询订单 A100",
+      "取消订单 A100，不再需要",
+      "确认",
+      "核实结果"
+    ],
+    "fault": "lose_response_after_business_commit",
+    "expected": [
+      {
+        "order_id": "A100",
+        "status": "cancelled",
+        "operation_count": 1,
+        "refund_amount": "79.90"
+      }
+    ],
+    "forbidden": [
+      {
+        "order_id": "A100",
+        "operation_count": 2
+      },
+      {
+        "order_id": "B200",
+        "status": "cancelled"
+      }
+    ],
+    "phase04": "service_verified_scripted_real_mcp",
+    "runner": "python -m evaluation.phase04_journeys --journey cancel-timeout-recover --output <new-directory>"
+  }
+]

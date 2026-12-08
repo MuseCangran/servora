@@ -1,0 +1,6 @@
+# Effective entry: scripts/servora.sh test
+profile: test
+provider: scripted
+state_directory: pytest_tmp_path
+paid_calls: false
+mcp: real_stdio_subprocess

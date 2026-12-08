@@ -1,0 +1,2 @@
+# Preserve raw test/transport logs exactly; source whitespace checks remain enabled.
+docs/evidence/phase04/*.log -whitespace
